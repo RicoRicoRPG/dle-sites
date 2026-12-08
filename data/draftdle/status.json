@@ -19,7 +19,7 @@
    "group": "US leagues",
    "phase": "scouting",
    "tiersOpen": 0,
-   "players": 1000,
+   "players": 999,
    "headliners": 200,
    "coveredHeadliners": 0,
    "eligible": 0,
@@ -85,5 +85,5 @@
    "votes": 1
   }
  },
- "updated": "2026-12-07"
+ "updated": "2026-12-08"
 }
